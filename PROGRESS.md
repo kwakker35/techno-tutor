@@ -2,11 +2,11 @@
 
 Kofi updates this at the end of every session.
 
-**Current lesson:** 00 Setup and workflow
+**Current lesson:** 01 Beats, bars and counting
 
 | # | Lesson | Status | Date done | Notes |
 | --- | --- | --- | --- | --- |
-| 00 | Setup and workflow | Not started | | |
+| 00 | Setup and workflow | Done | 2026-12-22 | Heard the offbeat by ear, but placing the hat against the kick was the hard part. Prefers 150 BPM (120 OK, 180 too fast). Prefers the 909, but retry the 808 on headphones. Found his own open hat with `.decay(.4)`. "Acid Tracks" went from "don't love it" to 4.5/5 on a better speaker; the synth hooked him. Unsure what's on its offbeats: recheck in Lesson 01 or 03. |
 | 01 | Beats, bars and counting | Not started | | |
 | 02 | Tempo and BPM | Not started | | |
 | 03 | The grid | Not started | | |
