@@ -6,7 +6,7 @@
 	],
 	"settings": {
 		"files.associations": {
-			"**/my-work/**/*.js": "strudel"
+			"*.js": "strudel"
 		}
 	}
 }
