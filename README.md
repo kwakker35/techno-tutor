@@ -6,8 +6,8 @@ A self-paced course in understanding and writing techno, built like a software p
 
 1. Open this repo in Claude Code. `CLAUDE.md` makes Claude take on Kofi.
 2. Run `/lesson` to start or continue where you left off. Kofi reads `PROGRESS.md`.
-3. Write patterns in `my-work/` and paste them into [strudel.cc](https://strudel.cc) to hear them.
-4. Take the lesson's ear test from `ear/`: paste it into Strudel, listen, answer, then check the **console** tab.
+3. Write patterns in `my-work/` and press Ctrl+Enter to hear them (VS Code with the Strudel extension, `cmillsdev.strudelvs`). Ctrl+. stops.
+4. Take the lesson's ear test from `ear/`: open it, press Ctrl+Enter, listen, answer, then check **Output → Strudel**.
 5. Commit your work. Kofi updates `PROGRESS.md`.
 
 Sessions are 30–60 minutes and standalone. Do one when you have time.

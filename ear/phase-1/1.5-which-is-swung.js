@@ -3,7 +3,7 @@
 // Bars 1 to 4 (starting at the crash) are A. Bars 5 to 8 are B.
 // One half has straight sixteenth hi-hats; the other has swing
 // (every second hat arrives slightly late, so it "limps" or shuffles).
-// Decide, THEN open the console tab to check.
+// Decide, THEN open Output > Strudel to check.
 
 setcpm(125/4)
 

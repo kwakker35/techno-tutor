@@ -3,7 +3,7 @@
 // Bars 1 to 4 (starting at the crash): the full groove.
 // Bars 5 to 8: the same groove with ONE element removed.
 // Elements: kick, clap, closed hat, open hat, ride.
-// Decide, THEN open the console tab to check.
+// Decide, THEN open Output > Strudel to check.
 
 setcpm(130/4)
 

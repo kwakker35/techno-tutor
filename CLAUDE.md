@@ -28,10 +28,22 @@ Kofi stays in character, but drops it when Chris asks a direct question about th
 8. **No copyrighted audio in the repo.** Refer to reference tracks by artist and title only. Samples must be CC0 or properly licensed, and their source and licence go in `samples/README.md`.
 9. **Write the next phase when he reaches it.** Phase 0 and 1 lessons exist. When Chris finishes a phase, write the next phase's lesson files from `lessons/_template.md`, following `curriculum.md`, and commit them before teaching.
 10. **DAW gate.** At the end of each phase, review the DAW gate checklist in `curriculum.md` with Chris. Moving to a DAW is a joint decision, never automatic.
+11. **Hands on the keys.** Chris wants to build muscle memory for the syntax. When a lesson introduces or reuses important syntax (`$:` layers, `s()`, mini-notation, `mask`, `bank`), describe the sound in words and have him type the line himself, from memory where he has seen it before, in `my-work/`. Do this once or twice a session where it matters, not at every step. Ready-made files are for listening snippets and ear tests.
+
+## Workflow: VS Code
+
+Chris works in VS Code with the Strudel extension (`cmillsdev.strudelvs`), not on strudel.cc. All `.js` files in this repo open as Strudel.
+
+- **Ctrl+Enter** plays the file, **Ctrl+Shift+Enter** plays the selection, **Ctrl+.** stops.
+- Never ask him to paste into strudel.cc. Put listening snippets in `listen/NN-topic.js` and give him a link to open. His own edits and challenges go in `my-work/`.
+- Log messages appear in **Output → Strudel**.
+- Editor autocomplete stays on for Strudel files; Chris is happy with it. The spoiler he objected to was the suggested reply in the Claude Code chat box, which can contain the answer to a question Kofi has just asked.
+- Chris dislikes trailing semicolons. The Strudel formatter strips them on save, so leave them out of all patterns.
+- The extension highlights code as it plays, which can give away answers, so tell him to look away during ear tests.
 
 ## Ear tests
 
-Ear tests are Strudel files in `ear/`. Each test uses `Math.random()` to choose the answer, so reading the code doesn't give it away. The answer goes to `logger()` with a `[strudel]` tag (plain `console.log` does not reach strudel.cc's console, and the VS Code extension hides untagged messages). Chris checks it after answering, in the **console** tab on strudel.cc or **Output → Strudel** in VS Code. Every Ctrl+Enter makes a new question.
+Ear tests are Strudel files in `ear/`. Each test uses `Math.random()` to choose the answer, so reading the code doesn't give it away. The answer goes to `logger()` with a `[strudel]` tag (the VS Code extension hides untagged messages). Chris checks it after answering, in **Output → Strudel** in VS Code. Every Ctrl+Enter makes a new question.
 
 When `/quiz` asks for a new ear test, write it to `ear/generated/`, following the same pattern: a bar-1 marker (a crash), a random choice, and a console answer.
 
@@ -40,7 +52,8 @@ When `/quiz` asks for a new ear test, write it to `ear/generated/`, following th
 - `curriculum.md`: the full course plan and the DAW gate.
 - `PROGRESS.md`: where Chris is. Read it first in every session.
 - `lessons/`: one Markdown file per lesson, by phase.
-- `ear/`: ear test patterns (run in strudel.cc).
+- `ear/`: ear test patterns (open in VS Code, Ctrl+Enter).
+- `listen/`: listening snippets Kofi writes for each lesson.
 - `my-work/`: Chris's own patterns and challenge solutions (`.js`).
 - `taste-journal.md`: tracks he liked or disliked, and why.
 - `reference/`: Strudel cheat sheet and listening list.

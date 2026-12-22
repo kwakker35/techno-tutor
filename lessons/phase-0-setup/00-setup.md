@@ -8,7 +8,7 @@ Your tools are working, and you know the loop: write, listen, commit.
 
 ## 1. Listen
 
-Open [strudel.cc](https://strudel.cc), paste this in and press **Ctrl+Enter**. **Ctrl+.** stops it.
+In VS Code, paste this into a `.js` file in `my-work/` and press **Ctrl+Enter**. **Ctrl+.** stops it.
 
 ```js
 setcpm(130/4)
@@ -26,7 +26,7 @@ Kofi: *"Before we start, one thing about the job. Producers don't learn by readi
 
 1. Clone this repo and open it in Claude Code.
 2. Copy the snippet above into `my-work/00-first-loop.js`.
-3. Change `130` to `150`. Paste it into Strudel and listen. Faster, more urgent.
+3. Change `130` to `150`. Press Ctrl+Enter and listen. Faster, more urgent.
 4. Commit: `git commit -am "lesson-00: first loop"`.
 5. Run `/lesson` in Claude Code. From now on, that's how every session starts.
 

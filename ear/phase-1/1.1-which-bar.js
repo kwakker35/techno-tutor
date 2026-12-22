@@ -2,7 +2,7 @@
 //
 // The crash marks bar 1 of an 8-bar loop.
 // Count: "1 2 3 4" is one bar. Count bars on your fingers from the crash.
-// Decide your answer, THEN open the console tab to check.
+// Decide your answer, THEN open Output > Strudel to check.
 // Every Ctrl+Enter makes a new question.
 
 setcpm(128/4)

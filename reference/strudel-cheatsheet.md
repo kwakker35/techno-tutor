@@ -7,6 +7,7 @@ Checked against the Strudel docs in December 2026. Kofi checks anything new agai
 | Key | Action |
 | --- | --- |
 | Ctrl+Enter | Play, or update while playing |
+| Ctrl+Shift+Enter | Play the selection (VS Code) |
 | Ctrl+. | Stop |
 
 ## Mini-notation (inside the quotes)

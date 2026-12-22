@@ -3,7 +3,7 @@
 // Tap along to the kick (search "tap BPM" for a tapper, or count kicks
 // for 15 seconds and multiply by 4).
 // Choices: 120, 128, 135, 140, 150, 160.
-// Decide, THEN open the console tab to check.
+// Decide, THEN open Output > Strudel to check.
 
 const choices = [120, 128, 135, 140, 150, 160]
 const bpm = choices[Math.floor(Math.random() * choices.length)]

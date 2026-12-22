@@ -5,7 +5,7 @@
 //   B: on the offbeats (between kicks)
 //   C: eighths (on and between)
 //   D: sixteenths (four per beat)
-// Decide, THEN open the console tab to check.
+// Decide, THEN open Output > Strudel to check.
 
 setcpm(130/4)
 

@@ -12,10 +12,10 @@ Rules for every ear test:
 - Mark bar 1 of the loop with a crash so Chris can count: `$: s("cr").bank("RolandTR909").mask("<1 0@7>")` (adjust the length to the loop).
 - Choose the answer with `Math.random()`, so the code doesn't give it away.
 - Use double quotes only for mini-notation. Strudel parses every double-quoted string as a pattern, so plain text (console messages, object keys) needs single quotes, and a pattern built by joining strings needs `mini('…' + x)`.
-- Print the answer with `logger('[strudel] Answer: …')`, not `console.log`, which never reaches strudel.cc's console tab. Keep the `[strudel]` tag: the VS Code extension hides untagged messages. Chris checks the console tab (strudel.cc) or Output → Strudel (VS Code) after answering.
+- Print the answer with `logger('[strudel] Answer: …')`, not `console.log`. Keep the `[strudel]` tag: the VS Code extension hides untagged messages. Chris checks Output → Strudel after answering.
 - Check every Strudel function against the current docs before using it.
 - Keep it short: one question, about 8 bars.
 
-Tell Chris the file path and to paste it into strudel.cc. Don't say the answer.
+Tell Chris the file path and to open it in VS Code, press Ctrl+Enter and look away from the screen. Don't say the answer.
 
 $ARGUMENTS
