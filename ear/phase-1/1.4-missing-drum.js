@@ -8,15 +8,15 @@
 setcpm(130/4)
 
 const layers = {
-  "kick": s("bd*4"),
-  "clap": s("~ cp ~ cp"),
-  "closed hat": s("hh*16").gain(.3),
-  "open hat": s("[~ oh]*4").gain(.4),
-  "ride": s("rd*4").gain(.3),
+  'kick': s("bd*4"),
+  'clap': s("~ cp ~ cp"),
+  'closed hat': s("hh*16").gain(.3),
+  'open hat': s("[~ oh]*4").gain(.4),
+  'ride': s("rd*4").gain(.3),
 }
 const names = Object.keys(layers)
 const missing = names[Math.floor(Math.random() * names.length)]
-console.log("Ear test 1.4 answer: the " + missing + " was removed")
+logger('[strudel] Ear test 1.4 answer: the ' + missing + ' was removed')
 
 $: s("cr").bank("RolandTR909").gain(.5).mask("<1 0@7>")
 $: stack(...names.map(n => layers[n]))

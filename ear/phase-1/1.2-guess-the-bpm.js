@@ -7,7 +7,7 @@
 
 const choices = [120, 128, 135, 140, 150, 160]
 const bpm = choices[Math.floor(Math.random() * choices.length)]
-console.log("Ear test 1.2 answer: " + bpm + " BPM")
+logger('[strudel] Ear test 1.2 answer: ' + bpm + ' BPM')
 
 setcpm(bpm/4)
 

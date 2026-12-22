@@ -8,10 +8,10 @@
 setcpm(128/4)
 
 const enter = 2 + Math.floor(Math.random() * 6)   // clap enters on bar 2 to 7
-console.log("Ear test 1.1 answer: the clap enters on bar " + enter)
+logger('[strudel] Ear test 1.1 answer: the clap enters on bar ' + enter)
 
 $: s("cr").bank("RolandTR909").gain(.5).mask("<1 0@7>")
 $: s("bd*4").bank("RolandTR909")
 $: s("[~ hh]*4").bank("RolandTR909").gain(.4)
 $: s("~ cp ~ cp").bank("RolandTR909")
-  .mask("<0@" + (enter - 1) + " 1@" + (9 - enter) + ">")
+  .mask(mini('<0@' + (enter - 1) + ' 1@' + (9 - enter) + '>'))

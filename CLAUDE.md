@@ -31,7 +31,7 @@ Kofi stays in character, but drops it when Chris asks a direct question about th
 
 ## Ear tests
 
-Ear tests are Strudel files in `ear/`. Each test uses `Math.random()` to choose the answer, so reading the code doesn't give it away. The answer goes to `console.log`, which Chris checks in Strudel's **console** tab after answering. Every Ctrl+Enter makes a new question.
+Ear tests are Strudel files in `ear/`. Each test uses `Math.random()` to choose the answer, so reading the code doesn't give it away. The answer goes to `logger()` with a `[strudel]` tag (plain `console.log` does not reach strudel.cc's console, and the VS Code extension hides untagged messages). Chris checks it after answering, in the **console** tab on strudel.cc or **Output → Strudel** in VS Code. Every Ctrl+Enter makes a new question.
 
 When `/quiz` asks for a new ear test, write it to `ear/generated/`, following the same pattern: a bar-1 marker (a crash), a random choice, and a console answer.
 

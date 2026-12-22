@@ -10,14 +10,14 @@
 setcpm(130/4)
 
 const options = {
-  "A: on every beat": "hh*4",
-  "B: offbeats": "[~ hh]*4",
-  "C: eighths": "hh*8",
-  "D: sixteenths": "hh*16",
+  'A: on every beat': "hh*4",
+  'B: offbeats': "[~ hh]*4",
+  'C: eighths': "hh*8",
+  'D: sixteenths': "hh*16",
 }
 const names = Object.keys(options)
 const answer = names[Math.floor(Math.random() * names.length)]
-console.log("Ear test 1.3 answer: " + answer)
+logger('[strudel] Ear test 1.3 answer: ' + answer)
 
 $: s("bd*4").bank("RolandTR909")
 $: s(options[answer]).bank("RolandTR909").gain(.5)

@@ -8,7 +8,7 @@
 setcpm(125/4)
 
 const swungFirst = Math.random() < 0.5
-console.log("Ear test 1.5 answer: " + (swungFirst ? "A" : "B") + " is swung")
+logger('[strudel] Ear test 1.5 answer: ' + (swungFirst ? 'A' : 'B') + ' is swung')
 
 const straight = s("hh*16").bank("RolandTR909").gain(.5)
 const swung = straight.swingBy(1/3, 8)
