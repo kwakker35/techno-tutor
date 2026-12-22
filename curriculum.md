@@ -70,10 +70,10 @@ What defines each style you like, and finding your own sound.
 
 | # | Lesson |
 | --- | --- |
-| 27 | Acid (Phuture, Hardfloor, Josh Wink) |
+| 27 | Acid (Phuture, Hardfloor, Josh Wink, Charlotte de Witte) |
 | 28 | Hard techno (e.g. Novah) |
 | 29 | Hard bounce (e.g. HANÀ, two girls one mom) |
-| 30 | Trance and psy elements in hard dance |
+| 30 | Psytrance: rolling basslines, 140–150 BPM grooves, FX, and how psy elements turn up in hard techno |
 | 31 | Finding your sound: taste journal review |
 | 32 | Capstone: your own track, start to finish |
 

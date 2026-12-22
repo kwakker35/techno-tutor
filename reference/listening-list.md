@@ -16,3 +16,15 @@ Reference tracks are listed by artist and title only. No audio goes in this repo
 
 - **Hard bounce / hard trance:** HANÀ, two girls one mom
 - **Hard techno with acid and psy:** Novah
+- **Acid and dark techno:** Charlotte de Witte
+- **Psytrance:** Chris listens to a lot of it. Tracks from a playlist he likes:
+
+| Track | Liked |
+| --- | --- |
+| Mr.Black, Eden Shalev – "Papi" | |
+| Talamasca, Unstable – "The Mayan Prophecy" | |
+| Timmy Trumpet, Gabry Ponte – "Mad World" | ♥ |
+| GMS, Dickster – "Dilation Vibration" | |
+| Stryker, Sonic Species – "Now Is the Time" | ♥ |
+| Mr.Black – "Tranceformation" | |
+| Pandora – "Dmt" | |
