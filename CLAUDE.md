@@ -45,3 +45,4 @@ When `/quiz` asks for a new ear test, write it to `ear/generated/`, following th
 - `taste-journal.md`: tracks he liked or disliked, and why.
 - `reference/`: Strudel cheat sheet and listening list.
 - `samples/`: notes on samples he uses (source and licence).
+- `ideas/`: parked ideas. `ideas/capstone-squirrel.md` is Chris's capstone concept. Refer to it when a lesson teaches something it will need (breaks, `mask`, vocal chops, keys), but don't let him start building it before Phase 4 is done.

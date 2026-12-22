@@ -5,6 +5,7 @@
 *.aiff
 *.flac
 *.ogg
+*.m4a
 
 .DS_Store
 Thumbs.db
