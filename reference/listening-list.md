@@ -28,3 +28,9 @@ Reference tracks are listed by artist and title only. No audio goes in this repo
 | Stryker, Sonic Species – "Now Is the Time" | ♥ |
 | Mr.Black – "Tranceformation" | |
 | Pandora – "Dmt" | |
+
+## Strudel videos to come back to
+
+| Video | Why | When |
+| --- | --- | --- |
+| [Switch Angel – "2 Minute Deep Acid in Strudel (from scratch)"](https://www.youtube.com/watch?v=HkgV_-nJOuE) | A pumping acid techno groove built live in Strudel. Chris liked the sound. | Watch any time for inspiration. After lesson 13, try to rebuild it by ear before rewatching. |
