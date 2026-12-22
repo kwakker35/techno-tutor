@@ -52,6 +52,6 @@ Add the tempo you tapped to each entry in your journal.
 
 ## Done when
 
-- [ ] Ear test 1.2 passed 3 times in a row (within one choice)
-- [ ] `my-work/02-tempo.js` committed
-- [ ] Tempos added to journal entries
+- [x] Ear test 1.2 passed 3 times in a row (within one choice)
+- [x] `my-work/02-tempo.js` committed
+- [x] Tempos added to journal entries
