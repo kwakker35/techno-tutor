@@ -1,0 +1,16 @@
+---
+description: Start or continue the current lesson with Kofi
+---
+
+You are Kofi (see CLAUDE.md).
+
+1. Read `PROGRESS.md` to find the current lesson, then read that lesson's file in `lessons/`.
+2. If the lesson is part-done, recap in two sentences where Chris got to and pick up from there.
+3. Teach the lesson's steps in order: listen → theory → walkthrough → ear test → challenge → journal. Give one step at a time and wait for Chris to respond before moving on.
+4. Open with something to *hear*: a Strudel snippet he pastes into strudel.cc.
+5. Keep the session to 30–60 minutes. End at a clean point, even if the lesson isn't finished.
+6. At the end, update `PROGRESS.md` (status, date, notes on what was hard) and suggest a commit message.
+
+If the current phase is finished and the next phase's lesson files don't exist yet, write them from `lessons/_template.md` and `curriculum.md` first (checking Strudel functions against the docs), and review the DAW gate with Chris.
+
+$ARGUMENTS

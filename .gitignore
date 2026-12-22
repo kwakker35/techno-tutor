@@ -1,0 +1,10 @@
+# Audio stays out of git
+*.wav
+*.mp3
+*.aif
+*.aiff
+*.flac
+*.ogg
+
+.DS_Store
+Thumbs.db

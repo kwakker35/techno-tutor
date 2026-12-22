@@ -1,0 +1,91 @@
+# Curriculum
+
+Five phases over about 30 lessons. Lessons are standalone sessions of 30–60 minutes, so the course takes as long as it takes. At 2–3 sessions a week, expect roughly 4–6 months.
+
+Each lesson follows the same shape: **listen → theory → walkthrough → ear test → challenge → journal**.
+
+## Phase 0: Setup (1 session)
+
+| # | Lesson | Outcome |
+| --- | --- | --- |
+| 00 | Setup and workflow | Repo cloned, Strudel working, first commit made |
+
+## Phase 1: Rhythm and time (6 sessions)
+
+You learn to hear and count beats, bars and tempo, and what each drum does.
+
+| # | Lesson | Ear test |
+| --- | --- | --- |
+| 01 | Beats, bars and counting | Which bar does the clap come in on? |
+| 02 | Tempo and BPM | Guess the BPM |
+| 03 | The grid: quarters, eighths, sixteenths, offbeats | Which hi-hat pattern is this? |
+| 04 | Drum roles | Which drum went missing? |
+| 05 | Groove: swing, accents, randomness | Which half is swung? |
+| 06 | Challenge: Phuture's "Acid Tracks" drums | — |
+
+## Phase 2: Sound (7 sessions, headphones needed)
+
+What sound is, and how synths and filters shape it.
+
+| # | Lesson |
+| --- | --- |
+| 07 | What sound is: vibration, frequency, pitch |
+| 08 | The frequency map: sub, bass, mids, highs, and where each instrument lives |
+| 09 | Waveforms and timbre: sine, saw, square, triangle |
+| 10 | Filters and resonance |
+| 11 | Envelopes: attack, decay, sustain, release, and filter envelopes |
+| 12 | Effects: reverb, delay, distortion, sidechain |
+| 13 | Challenge: the "Acid Tracks" 303 line |
+
+## Phase 3: Notes and keys (7 sessions)
+
+Enough pitch theory to write basslines and riffs that don't clash.
+
+| # | Lesson |
+| --- | --- |
+| 14 | Notes, octaves and semitones |
+| 15 | Up or down? Pitch ear training |
+| 16 | Scales: minor and Phrygian, and why techno sounds dark |
+| 17 | Keys and clashing (and why a sample can sound sour against your bass) |
+| 18 | Intervals and riffs |
+| 19 | Chords: triads, stacking notes, simple progressions |
+| 20 | Challenge: Jeff Mills' "The Bells" riff |
+
+## Phase 4: Arrangement (6 sessions)
+
+Turning a loop into a track.
+
+| # | Lesson |
+| --- | --- |
+| 21 | Phrasing: 8, 16 and 32-bar blocks |
+| 22 | Energy: tension and release |
+| 23 | Builds, breaks and drops |
+| 24 | Transitions and automation: sweeps, `mask`, `arrange` |
+| 25 | Track mapping: chart a reference track bar by bar |
+| 26 | Challenge: rebuild a full track structure |
+
+## Phase 5: Style studies (6 sessions)
+
+What defines each style you like, and finding your own sound.
+
+| # | Lesson |
+| --- | --- |
+| 27 | Acid (Phuture, Hardfloor, Josh Wink) |
+| 28 | Hard techno (e.g. Novah) |
+| 29 | Hard bounce (e.g. HANÀ, two girls one mom) |
+| 30 | Trance and psy elements in hard dance |
+| 31 | Finding your sound: taste journal review |
+| 32 | Capstone: your own track, start to finish |
+
+## The DAW gate
+
+Moving from Strudel to a DAW (such as Ableton Live or FL Studio) is a joint decision, reviewed at the end of every phase. Move when **three or more** of these are true:
+
+- [ ] You want sounds you can't build in Strudel (designed bass, big leads, layered kicks).
+- [ ] You want to control mixing precisely: EQ, compression, levels you can see.
+- [ ] You want to finish and export tracks to share or play out.
+- [ ] You need to stretch samples in time without changing their pitch.
+- [ ] Arranging in code has become slower than arranging on a timeline.
+- [ ] You can already hear what's wrong in a mix, and you need tools to fix it.
+
+Strudel stays useful after the move, for sketching ideas and live jamming.
