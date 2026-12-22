@@ -1,0 +1,7 @@
+setcpm(128 / 4)
+$: s("bd*4").bank("RolandTR909")
+$: s("[~ cp ~ cp]").bank("RolandTR909")
+$: s("cr")
+  .bank("RolandTR909")
+  .mask("<1 0@3>")
+  .gain(0.5)

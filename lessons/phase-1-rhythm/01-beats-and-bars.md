@@ -45,6 +45,6 @@ Listen to any track you like. Count 16 bars from the first kick. What changed at
 
 ## Done when
 
-- [ ] Ear test 1.1 passed 3 times in a row
-- [ ] `my-work/01-blocks.js` committed
-- [ ] Journal entry written
+- [x] Ear test 1.1 passed 3 times in a row
+- [x] `my-work/01-blocks.js` committed
+- [x] Journal entry written

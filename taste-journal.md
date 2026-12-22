@@ -28,3 +28,4 @@ One entry per track. The aim is to put into words *why* something works for you.
 - What's on the offbeats: the deep beep, and maybe the high hat
 - One thing I'd steal: the synth "tweeting"
 - One thing I'd change: the tempo, slightly faster
+- Bar count (Lesson 01, 2026-12-22): counted 16 bars from the start, about 32 seconds. Nothing obvious changed at bar 17: same kick, same overall sounds.
