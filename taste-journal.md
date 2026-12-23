@@ -29,6 +29,8 @@ One entry per track. The aim is to put into words *why* something works for you.
 - One thing I'd steal: the synth "tweeting"
 - One thing I'd change: the tempo, slightly faster
 - Bar count (Lesson 01, 2026-12-22): counted 16 bars from the start, about 32 seconds. Nothing obvious changed at bar 17: same kick, same overall sounds.
+- On headphones (Lesson 03, 2026-12-23): a whole wave, like a seashore, at the start that I had never heard. The kick is much rounder, and more muffled than the 909 in Strudel.
+- What's on the offbeats, rechecked (Lesson 03): the hat, which plays steady sixteenths at a low, even volume, so it lands on the offbeats and everywhere else. The deep beep sounds like eighths, not just the offbeat. The hat may be an open hat cut very short.
 
 ### Novah – Rave Kid
 - Date heard: 2026-12-22

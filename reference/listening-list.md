@@ -35,3 +35,5 @@ Reference tracks are listed by artist and title only. No audio goes in this repo
 | --- | --- | --- |
 | [Switch Angel – "2 Minute Deep Acid in Strudel (from scratch)"](https://www.youtube.com/watch?v=HkgV_-nJOuE) | A pumping acid techno groove built live in Strudel. Chris liked the sound. | Watch any time for inspiration. After lesson 13, try to rebuild it by ear before rewatching. |
 | [Switch Angel – "Coding Trance Music (Full Narrated)"](https://www.youtube.com/watch?v=GWXCCBsOMSg) | A trance track built live in Strudel, with narration. Chris loved the layering and the voice. | After lessons 16 and 17 (scales and keys), to look at why it uses G minor. |
+| [Strudel recreation of New Order – "Blue Monday"](https://www.youtube.com/watch?v=ilF4t0jSBUo&list=PLQYcVXnINbtZ53tIk1TRSy1hLHHIC6utM&index=9) | A song Chris already knows, rebuilt in Strudel. Chris found it. | Drums after lesson 05. Bass and synth after lessons 16 and 17. |
+| [Strudel recreation of The Human League – "Don't You Want Me"](https://www.youtube.com/watch?v=1Tz6sgaZQN0) | By the same person. Another song Chris already knows. | After lessons 16 and 17. |

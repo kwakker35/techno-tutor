@@ -1,0 +1,10 @@
+setcpm(130 / 4)
+$: s("bd*4").bank("RolandTR909")
+_$: s("[hh hh hh oh]*4")
+  .bank("RolandTR909")
+  .gain(0.5)
+$: s("[hh hh oh hh]*4")
+  .bank("RolandTR909")
+  .gain(0.5)
+
+_$: s("hh*16").bank("RolandTR909").gain(0.5)

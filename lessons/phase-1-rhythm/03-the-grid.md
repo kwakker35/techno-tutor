@@ -29,7 +29,7 @@ Kofi: *"Think of each bar as a grid. Split it into 4 and you have **quarter note
 
 1. Count "one-e-and-a" along with `hh*16`.
 2. Write a pattern with hats only on the "a" of each beat: `s("[~ ~ ~ hh]*4")`.
-3. Try an open hat on the offbeat with closed hats around it: `s("[hh oh hh hh]*4")`.
+3. Try an open hat on the offbeat with closed hats around it: `s("[hh hh oh hh]*4")`.
 4. Listen to "Acid Tracks" again. Where are its hi-hats on the grid?
 
 ## 4. Ear test
@@ -46,6 +46,6 @@ For one track, note what's on the offbeats: hat, bass, clap or nothing?
 
 ## Done when
 
-- [ ] Ear test 1.3 passed 3 times in a row
-- [ ] `my-work/03-grid.js` committed
-- [ ] Journal entry written
+- [x] Ear test 1.3 passed 3 times in a row
+- [x] `my-work/03-grid.js` committed
+- [x] Journal entry written
