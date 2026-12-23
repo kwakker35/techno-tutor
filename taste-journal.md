@@ -53,3 +53,16 @@ One entry per track. The aim is to put into words *why* something works for you.
 - Compared with "Rave Kid": simpler, with less nuance and layering, though I find a few more layers the more I listen. Feels more achievable for me.
 - One thing I'd steal: the pauses, and how they keep a song interesting without a build and drop.
 - One thing I'd change: make it slightly less intense.
+
+### Switch Angel – Coding Trance
+- Date heard: 2026-12-23. Met it through the video ["Coding Trance Music (Full Narrated)"](https://www.youtube.com/watch?v=GWXCCBsOMSg), then heard the released track.
+- Liked it? (1–5): 4 for both versions. "The tune is sick."
+- Tempo (tap it): 140 BPM (read from her code, `140/4`, not tapped). Right in my sweet spot.
+- What grabbed me: the depth and variation she gets from a few lines. Two simple loops, the bassline and the main one, with effects and nested patterns layered on. The riser is cool too, and so are the tones and the trance vocal.
+- The kick (video version): soft and more rounded. Still powerful, without the harshness.
+- What's on the offbeats: no separate sound that I noticed. The bass and lead feel layered over the kick. (Kofi, from the code: the bass and a pulse sound run at 16 steps per bar, which fills the gaps.)
+- Video compared with the released track: the release is quite different, with more distortion and additional vocals, but it has the same feel, with the panned lead and the bass.
+- One thing I'd steal: her narration. What she says, and how she says it, tells the evolution of the track. The narrated version would make a cool track itself.
+- One thing I'd change: nothing, "or more correctly I don't yet understand what I might change".
+- To explore: why choose G minor? (Lessons 16 and 17.)
+- To check: how does one sound change character while it keeps playing? Describe it by ear, without the code. (Phase 2, filters.)

@@ -34,3 +34,4 @@ Reference tracks are listed by artist and title only. No audio goes in this repo
 | Video | Why | When |
 | --- | --- | --- |
 | [Switch Angel – "2 Minute Deep Acid in Strudel (from scratch)"](https://www.youtube.com/watch?v=HkgV_-nJOuE) | A pumping acid techno groove built live in Strudel. Chris liked the sound. | Watch any time for inspiration. After lesson 13, try to rebuild it by ear before rewatching. |
+| [Switch Angel – "Coding Trance Music (Full Narrated)"](https://www.youtube.com/watch?v=GWXCCBsOMSg) | A trance track built live in Strudel, with narration. Chris loved the layering and the voice. | After lessons 16 and 17 (scales and keys), to look at why it uses G minor. |
