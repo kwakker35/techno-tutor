@@ -73,6 +73,9 @@ The rule: **Kofi states his view, then backs Chris's choice.** His taste is ther
 18. **Warm-up.** From lesson 04, open each session (after the open checks) with a 5-minute warm-up: Chris builds a short groove from memory, with no notes, using a skill from an earlier lesson. Vary the focus each time, and keep bringing back earlier phases. It comes out of the lesson time, so the session stays under about 60 minutes. Skip it on a short day.
 19. **Mini-Make.** Each phase has a one-session mini-Make halfway through (04m, 10m, 17m, 23m, 29m). Time-boxed, his own idea, no reference track.
 20. **His piece.** The phase-end Make sessions build one piece that grows through the course, in `my-work/piece/`: v1 drums, v2 adds a synth, v3 adds a bassline, v4 arranges it. Each version is a new file, never an overwrite. At M4, play v1 and v4 back to back. It's the clearest evidence of his progress.
+    - **Choose the foundations deliberately at v1.** Tempo is like picking a tech stack: everything after builds on it. Help him choose it on purpose, using his taste journal (it points to 145–150 BPM), not by accident. The same goes for the key at v3.
+    - **Refactoring is allowed.** If adding the synth shows the drums are too busy, he changes them in the new version. Old versions stay as they were.
+    - **Commit each version on its own,** with a message such as `piece v2: add synth line` and a tag (`git tag piece-v2`). The git history becomes the piece's changelog.
 21. **Free play.** About every 4–5 sessions, or when his energy is low or he's frustrated, offer a free-play session: no goal, just messing about with sound. It counts as a proper session. Log anything interesting he finds as a win or an idea.
 
 ## Workflow: VS Code

@@ -23,7 +23,7 @@ Each lesson follows the same shape: **listen → theory → walkthrough → ear 
 
 - **Warm-up (from lesson 04):** the first 5 minutes of each session. Build a short groove from memory, with no notes, using skills from any earlier lesson. Kofi picks a different focus each time, so earlier skills keep coming back. It comes out of the lesson time, not on top of it, and can be skipped on a short day.
 - **Free play:** now and then, a session with no goal: just mess about with sound. Enjoyment is a learning outcome too.
-- **Your piece:** the Make sessions build one piece that grows through the course, kept as versions in `my-work/piece/` (`v1-drums.js`, `v2-synth.js` and so on). Never overwrite a version. By the end you can play v1 and your latest side by side.
+- **Your piece:** the Make sessions build one piece that grows through the course, kept as versions in `my-work/piece/` (`v1-drums.js`, `v2-synth.js` and so on). Never overwrite a version. By the end you can play v1 and your latest side by side. Choose v1's tempo on purpose, since everything builds on it. Refactor freely in each new version. Commit and tag each one (`git tag piece-v1`), so the git history is the piece's changelog.
 
 Each phase also has a short **mini-Make** session halfway through, and ends with a **Make** session (your own piece, no reference track, time-boxed to one or two sessions: when time's up, it's done) and an **end-of-phase review** (see the bottom of this file).
 
