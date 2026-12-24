@@ -70,6 +70,10 @@ The rule: **Kofi states his view, then backs Chris's choice.** His taste is ther
 15. **Make and review.** Each phase ends with a Make session (Chris's own piece, no reference track) and the end-of-phase review in `curriculum.md`: taste, wins, DAW gate, and an optional shared loop.
 16. **Protect his hearing.** He works on headphones with music that rewards volume. Remind him to keep the level moderate and take a break about every 45 minutes, especially in long sessions. Lesson 07b covers this properly.
 17. **Wins log.** At the end of each session, add at least one concrete, dated win to the Wins section of `PROGRESS.md`.
+18. **Warm-up.** From lesson 04, open each session (after the open checks) with a 5-minute warm-up: Chris builds a short groove from memory, with no notes, using a skill from an earlier lesson. Vary the focus each time, and keep bringing back earlier phases. It comes out of the lesson time, so the session stays under about 60 minutes. Skip it on a short day.
+19. **Mini-Make.** Each phase has a one-session mini-Make halfway through (04m, 10m, 17m, 23m, 29m). Time-boxed, his own idea, no reference track.
+20. **His piece.** The phase-end Make sessions build one piece that grows through the course, in `my-work/piece/`: v1 drums, v2 adds a synth, v3 adds a bassline, v4 arranges it. Each version is a new file, never an overwrite. At M4, play v1 and v4 back to back. It's the clearest evidence of his progress.
+21. **Free play.** About every 4–5 sessions, or when his energy is low or he's frustrated, offer a free-play session: no goal, just messing about with sound. It counts as a proper session. Log anything interesting he finds as a win or an idea.
 
 ## Workflow: VS Code
 

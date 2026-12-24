@@ -21,7 +21,11 @@ Each lesson follows the same shape: **listen → theory → walkthrough → ear 
 
   Prefix with `_` (for example `._punchcard()`) to draw it under that line instead of behind the code. Which visuals work in VS Code is being tested with `listen/visuals-test.js`. Any that don't work there get used on strudel.cc instead.
 
-Each phase also ends with a **Make** session (your own piece, no reference track, time-boxed to one or two sessions: when time's up, it's done) and an **end-of-phase review** (see the bottom of this file).
+- **Warm-up (from lesson 04):** the first 5 minutes of each session. Build a short groove from memory, with no notes, using skills from any earlier lesson. Kofi picks a different focus each time, so earlier skills keep coming back. It comes out of the lesson time, not on top of it, and can be skipped on a short day.
+- **Free play:** now and then, a session with no goal: just mess about with sound. Enjoyment is a learning outcome too.
+- **Your piece:** the Make sessions build one piece that grows through the course, kept as versions in `my-work/piece/` (`v1-drums.js`, `v2-synth.js` and so on). Never overwrite a version. By the end you can play v1 and your latest side by side.
+
+Each phase also has a short **mini-Make** session halfway through, and ends with a **Make** session (your own piece, no reference track, time-boxed to one or two sessions: when time's up, it's done) and an **end-of-phase review** (see the bottom of this file).
 
 ## Phase 0: Setup (1 session)
 
@@ -39,10 +43,11 @@ You learn to hear and count beats, bars and tempo, and what each drum does.
 | 02 | Tempo and BPM | Guess the BPM |
 | 03 | The grid: quarters, eighths, sixteenths, offbeats | Which hi-hat pattern is this? |
 | 04 | Drum roles | Which drum went missing? |
+| 04m | Mini-Make: a 4-bar groove of your own, using lessons 01–04. One session. | — |
 | 05 | Groove: swing, accents, randomness | Which half is swung? |
 | 06 | Challenge: Phuture's "Acid Tracks" drums | — |
 | 06b | Bonus: drums beyond techno. The kick and snare grooves of Queen's "Another One Bites the Dust" and "Radio Ga Ga", and Metallica's "Enter Sandman", by ear. Rock and funk backbeats against techno's four-to-the-floor. | — |
-| M1 | Make: your own 8-bar drum loop, using only Phase 1 tools (drums, grid, groove). No reference track. | — |
+| M1 | Make: **your piece, v1.** An 8-bar drum loop of your own, using only Phase 1 tools (drums, grid, groove). No reference track. Save as `my-work/piece/v1-drums.js`. | — |
 
 ## Phase 2: Sound (7 sessions, headphones needed)
 
@@ -55,10 +60,11 @@ What sound is, and how synths and filters shape it.
 | 08 | The frequency map: sub, bass, mids, highs, and where each instrument lives |
 | 09 | Waveforms and timbre: sine, saw, square, triangle |
 | 10 | Filters and resonance |
+| 10m | Mini-Make: a short synth sketch with a filter you move by hand (a slider, if it works where you are) |
 | 11 | Envelopes: attack, decay, sustain, release, and filter envelopes |
 | 12 | Effects: reverb, delay, distortion, sidechain |
 | 13 | Challenge: the "Acid Tracks" 303 line |
-| M2 | Make: a loop with one synth line you shaped yourself, with filter and envelope |
+| M2 | Make: **your piece, v2.** Add one synth line to v1, shaped yourself with filter and envelope. Save as `v2-synth.js` |
 
 ## Phase 3: Notes and keys (7 sessions)
 
@@ -70,11 +76,12 @@ Enough pitch theory to write basslines and riffs that don't clash.
 | 15 | Up or down? Pitch ear training |
 | 16 | Scales: minor and Phrygian, and why techno sounds dark |
 | 17 | Keys and clashing (and why a sample can sound sour against your bass) |
+| 17m | Mini-Make: a 2-bar melody of your own, in a key you choose |
 | 18 | Intervals and riffs |
 | 19 | Chords: triads, stacking notes, simple progressions |
 | 20 | Challenge: Jeff Mills' "The Bells" riff |
 | 20b | Bonus: basslines and riffs by ear. Queen's "Another One Bites the Dust" bassline, the synth and chords of "Radio Ga Ga" and "It's a Kind of Magic", and the "Enter Sandman" riff. |
-| M3 | Make: your own bassline or riff, in a key you choose, over your M1 or M2 loop |
+| M3 | Make: **your piece, v3.** Add your own bassline or riff to v2, in a key you choose. Save as `v3-bass.js` |
 
 ## Phase 4: Arrangement (6 sessions)
 
@@ -85,10 +92,11 @@ Turning a loop into a track.
 | 21 | Phrasing: 8, 16 and 32-bar blocks |
 | 22 | Energy: tension and release |
 | 23 | Builds, breaks and drops |
+| 23m | Mini-Make: a 16-bar build and drop, from any loop of yours |
 | 24 | Transitions and automation: sweeps, `mask`, `arrange` |
 | 25 | Track mapping: chart a reference track bar by bar (optionally a Queen song too, to compare verse–chorus song structure with techno's 16-bar blocks) |
 | 26 | Challenge: rebuild a full track structure |
-| M4 | Make: arrange one of your own loops into a 2–3 minute piece with a build, a break and a drop |
+| M4 | Make: **your piece, v4.** Arrange v3 into 2–3 minutes with a build, a break and a drop. Save as `v4-arranged.js`. Then play v1 and v4 back to back |
 
 ## Phase 5: Style studies (6 sessions)
 
@@ -99,6 +107,7 @@ What defines each style you like, and finding your own sound.
 | 27 | Acid (Phuture, Hardfloor, Josh Wink, Charlotte de Witte) |
 | 28 | Hard techno (e.g. Novah) |
 | 29 | Hard bounce (e.g. HANÀ, two girls one mom) |
+| 29m | Mini-Make: a loop in whichever style you've enjoyed most so far |
 | 30 | Psytrance: rolling basslines, 140–150 BPM grooves, FX, and how psy elements turn up in hard techno |
 | 31 | Finding your sound: taste journal review |
 | 32 | Capstone: your own track, start to finish |

@@ -29,6 +29,16 @@ Concrete, dated evidence of progress. Read this on frustrating days.
 
 - Current `minGap`: 7 (not started yet; begins with lesson 04).
 
+## Your piece
+
+Versions in `my-work/piece/`. One new file per Make session; never overwrite.
+
+- Not started. v1 (drums) comes at M1, the end of Phase 1.
+
+## Session rhythm
+
+- Warm-ups start with lesson 04. Last free-play session: none yet.
+
 ## Open checks
 
 Things to recheck or finish, gathered from lessons and the taste journal. At the start of each session Kofi recommends one or two to clear first (see CLAUDE.md rule 13). Move an item to "Cleared" with the date and result. Items tied to a future lesson wait for it.
