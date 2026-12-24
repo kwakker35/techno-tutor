@@ -22,6 +22,7 @@ You learn to hear and count beats, bars and tempo, and what each drum does.
 | 04 | Drum roles | Which drum went missing? |
 | 05 | Groove: swing, accents, randomness | Which half is swung? |
 | 06 | Challenge: Phuture's "Acid Tracks" drums | — |
+| 06b | Bonus: drums beyond techno. The kick and snare grooves of Queen's "Another One Bites the Dust" and "Radio Ga Ga", and Metallica's "Enter Sandman", by ear. Rock and funk backbeats against techno's four-to-the-floor. | — |
 
 ## Phase 2: Sound (7 sessions, headphones needed)
 
@@ -50,6 +51,7 @@ Enough pitch theory to write basslines and riffs that don't clash.
 | 18 | Intervals and riffs |
 | 19 | Chords: triads, stacking notes, simple progressions |
 | 20 | Challenge: Jeff Mills' "The Bells" riff |
+| 20b | Bonus: basslines and riffs by ear. Queen's "Another One Bites the Dust" bassline, the synth and chords of "Radio Ga Ga" and "It's a Kind of Magic", and the "Enter Sandman" riff. |
 
 ## Phase 4: Arrangement (6 sessions)
 
@@ -61,7 +63,7 @@ Turning a loop into a track.
 | 22 | Energy: tension and release |
 | 23 | Builds, breaks and drops |
 | 24 | Transitions and automation: sweeps, `mask`, `arrange` |
-| 25 | Track mapping: chart a reference track bar by bar |
+| 25 | Track mapping: chart a reference track bar by bar (optionally a Queen song too, to compare verse–chorus song structure with techno's 16-bar blocks) |
 | 26 | Challenge: rebuild a full track structure |
 
 ## Phase 5: Style studies (6 sessions)

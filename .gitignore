@@ -7,5 +7,8 @@
 *.ogg
 *.m4a
 
+# Cover recreations of copyrighted songs stay local (CLAUDE.md rule 12)
+my-work/covers/
+
 .DS_Store
 Thumbs.db

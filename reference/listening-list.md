@@ -29,6 +29,17 @@ Reference tracks are listed by artist and title only. No audio goes in this repo
 | Mr.Black – "Tranceformation" | |
 | Pandora – "Dmt" | |
 
+## Beyond electronic: cover studies
+
+Chris is a big Queen fan, and likes Metallica and Slayer (his "cleanser"). These are by-ear studies for the bonus lessons. Recreations stay in `my-work/covers/`, off the public repo.
+
+| Track | What to study | When |
+| --- | --- | --- |
+| Queen – "Another One Bites the Dust" | The drum groove, then the bassline | Drums: lesson 06b. Bassline: lesson 20b |
+| Queen – "Radio Ga Ga" | The stomping drum pattern, then the synths and chords | Drums: lesson 06b. Synths and chords: lesson 20b |
+| Queen – "It's a Kind of Magic" | The groove, bassline and chords | Lesson 20b |
+| Metallica – "Enter Sandman" | The rock drum beat, then the riff | Drums: lesson 06b. Riff: lesson 20b |
+
 ## Strudel videos to come back to
 
 | Video | Why | When |
