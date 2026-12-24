@@ -14,10 +14,32 @@ Kofi updates this at the end of every session.
 | 05 | Groove | Not started | | |
 | 06 | Challenge: "Acid Tracks" drums | Not started | | |
 
+## Open checks
+
+Things to recheck or finish, gathered from lessons and the taste journal. At the start of each session Kofi recommends one or two to clear first (see CLAUDE.md rule 13). Move an item to "Cleared" with the date and result. Items tied to a future lesson wait for it.
+
+| Check | Came from | Needs | Feeds |
+| --- | --- | --- | --- |
+| Retry the 808 kit | Lessons 00–01 | Headphones | Lesson 04 (drum roles), 06 (kit choice) |
+| Retry the 909 open hat (too bright on speakers) | Lesson 01 | Headphones | Lesson 04 |
+| Is the bounce in Novah's "Rave Kid" from the kick? | Lesson 02 journal | Headphones | Lesson 04 |
+| Count the "Rave Kid" intro: 16 bars, with the hat build over the last 4? | Lesson 02 journal | Counting | Lessons 21–23 (arrangement) |
+| Count when the hat goes in and out in HANÀ's "Bounce With It" | Lesson 02 journal | Counting | Lesson 21 (phrasing) |
+| Retry 150 BPM when fresh (felt fast late at night) | Lesson 02 | Nothing | Taste: sets his tempo range |
+| Count "one-e-and-a" from 60 BPM, building up | Lesson 03 | Nothing | Lessons 03 and 05 |
+| Try kits closer to the muffled "Acid Tracks" kick | Lesson 03 | Headphones | Lesson 06 (wait for it) |
+| How one sound changes character while it plays (Switch Angel) | Journal, 2026-12-23 | Phase 2 | Lessons 10–11 (wait) |
+| Why G minor? (Switch Angel) | Journal, 2026-12-23 | Phase 3 | Lessons 16–17 (wait) |
+
+### Cleared
+
+| Check | Date | Result |
+| --- | --- | --- |
+
 ## Gear
 
 - Headphones: AKG K72 (wired, closed-back), arrived 2026-12-23. Bass check passed: 55 Hz clear and steady, rising in loudness through 110 and 220 Hz (normal for ears), no change when the cups are pressed. Bass-dependent exercises are fine on headphones; still flag them if he is on speakers.
-- To retry on headphones: the 808 kit, the 909 open hat (too bright on speakers), and whether the bounce in "Rave Kid" comes from the kick.
+- Headphone retries are tracked in Open checks above.
 - Laptop may not have a headphone jack. Use the PC's rear jack, or a USB-C to 3.5mm adapter with a built-in DAC. No Bluetooth.
 
 ## DAW gate reviews
