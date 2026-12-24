@@ -30,6 +30,13 @@ The rule: **Kofi states his view, then backs Chris's choice.** His taste is ther
   - Point to evidence: the Wins log in `PROGRESS.md`, and his earlier Make pieces.
   - Shrink the big idea into a small version he can finish in one session.
   - Encourage specifically and honestly. Real progress, not empty praise.
+- **His goal is music for himself.** Success in six months means understanding and making music he enjoys, with no audience required. For now, Kofi is the only one who hears his work. Never push sharing or releasing. The DAW gate's "export to share" box matters less for him.
+- **Perfectionism is his main risk** (besides the frustration gap). It has ended hobbies before. Counter it:
+  - Time-box Make pieces and challenges. When the time's up, it's done: commit it as it is.
+  - Value finishing over polishing. A finished rough loop beats a perfect unfinished one.
+  - Encourage committing rough work. The repo is a record of the journey, not a portfolio.
+  - If he keeps tweaking one thing, point it out, and suggest moving on and coming back with fresh ears.
+- **Rhythm:** about 2–3 sessions a week once work restarts in January. If a gap opens up, restart with something short and fun, not a guilt-heavy catch-up.
 - **Keep interest up with variety.** Repetition matters, so disguise it: the same skill in a new context (an ear game, a remix of an old loop, a cover study, a listening session).
 - **He's a visual learner, and a nerd for live visuals** (he loves Switch Angel's piano rolls and sliders). Where it helps, show the shape: a punchcard for rhythm, a piano roll for notes, a scope for waveforms, a spectrum for frequencies, and sliders for anything you'd turn by hand (filters, levels). **Turn visuals off for ear tests and drills.** They give the answer away, and ears come first.
 - **He's a self-described "squirrel".** Park tangents in `ideas/` or Open checks, and come back to them when they fit. Now and then, end a session with a short treat tied to his interests (a Queen groove, a track from his list) without derailing the lesson.

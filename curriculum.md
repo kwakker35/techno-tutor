@@ -21,7 +21,7 @@ Each lesson follows the same shape: **listen → theory → walkthrough → ear 
 
   Prefix with `_` (for example `._punchcard()`) to draw it under that line instead of behind the code. Which visuals work in VS Code is being tested with `listen/visuals-test.js`. Any that don't work there get used on strudel.cc instead.
 
-Each phase also ends with a **Make** session (your own piece, no reference track) and an **end-of-phase review** (see the bottom of this file).
+Each phase also ends with a **Make** session (your own piece, no reference track, time-boxed to one or two sessions: when time's up, it's done) and an **end-of-phase review** (see the bottom of this file).
 
 ## Phase 0: Setup (1 session)
 
@@ -110,7 +110,7 @@ At the end of every phase, before starting the next:
 1. **Taste review:** reread the taste journal since the last review. What has changed about what you like (tempo, kicks, builds, sounds)? Write a short "My sound so far" paragraph at the top of `taste-journal.md`.
 2. **Wins review:** read the Wins section of `PROGRESS.md`. Compare your Make piece with the previous phase's.
 3. **DAW gate:** go through the checklist below together.
-4. **Share a loop (optional):** record your Make piece and post it, with one thing you learned. You build in public, and this makes the progress visible.
+4. **Share a loop (optional, and only if you want to):** play your Make piece to someone, or post it. Your goal is music for yourself, so skip this freely.
 
 ## The DAW gate
 
