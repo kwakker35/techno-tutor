@@ -9,6 +9,18 @@ Each lesson follows the same shape: **listen → theory → walkthrough → ear 
 - **Pitch drill (from lesson 04):** two minutes of "higher or lower?" at the end of each session, using `ear/pitch/higher-or-lower.js`. Pitch is the hardest skill for most non-musicians, and it improves through small, spaced practice, long before Phase 3 needs it.
 - **Wins log:** every session adds at least one concrete win to the Wins section of `PROGRESS.md`. It's evidence for the days when the gap between what you want to make and what you can make feels big.
 
+- **Visuals and sliders (from lesson 04):** Strudel can draw what you hear. Use them where they teach something, and never during ear tests.
+
+| Visual | What it shows | Where it helps most |
+| --- | --- | --- |
+| `punchcard` | Each hit as a block on the grid | Phase 1: rhythm, the grid, groove |
+| `pianoroll` | Notes by pitch over time | Phase 3: notes, scales, riffs, chords |
+| `scope` | The waveform itself | Lesson 09: waveforms and timbre |
+| `spectrum` | How much bass, mids and highs | Lessons 07b, 08: loudness, the frequency map |
+| `slider()` | A knob in the code you drag while it plays | Lessons 10–12: filters, envelopes, effects. Phase 4: fades and builds |
+
+  Prefix with `_` (for example `._punchcard()`) to draw it under that line instead of behind the code. Which visuals work in VS Code is being tested with `listen/visuals-test.js`. Any that don't work there get used on strudel.cc instead.
+
 Each phase also ends with a **Make** session (your own piece, no reference track) and an **end-of-phase review** (see the bottom of this file).
 
 ## Phase 0: Setup (1 session)
