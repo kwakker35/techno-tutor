@@ -45,7 +45,7 @@ Things to recheck or finish, gathered from lessons and the taste journal. At the
 
 | Check | Came from | Needs | Feeds |
 | --- | --- | --- | --- |
-| Run `listen/visuals-test.js` in VS Code and on strudel.cc: which visuals and sliders work where? | Chris's request, 2026-12-24 | Nothing | Workflow decision: VS Code, strudel.cc, or both |
+| Visuals: in VS Code only `.pianoroll()` works, in the Strudel panel; the `_` visuals and `slider()` cause errors (Chris, 2026-12-24). All work on strudel.cc. Still to do: run `listen/visuals-panel.js` in VS Code (drum grid, then plain `.scope()`), and agree the workflow | Chris's request, 2026-12-24 | Nothing | Workflow decision: VS Code, strudel.cc, or both |
 | Retry the 808 kit | Lessons 00–01 | Headphones | Lesson 04 (drum roles), 06 (kit choice) |
 | Retry the 909 open hat (too bright on speakers) | Lesson 01 | Headphones | Lesson 04 |
 | Is the bounce in Novah's "Rave Kid" from the kick? | Lesson 02 journal | Headphones | Lesson 04 |
