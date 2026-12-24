@@ -4,6 +4,13 @@ Five phases over about 30 lessons. Lessons are standalone sessions of 30–60 mi
 
 Each lesson follows the same shape: **listen → theory → walkthrough → ear test → challenge → journal**.
 
+## Running alongside every lesson
+
+- **Pitch drill (from lesson 04):** two minutes of "higher or lower?" at the end of each session, using `ear/pitch/higher-or-lower.js`. Pitch is the hardest skill for most non-musicians, and it improves through small, spaced practice, long before Phase 3 needs it.
+- **Wins log:** every session adds at least one concrete win to the Wins section of `PROGRESS.md`. It's evidence for the days when the gap between what you want to make and what you can make feels big.
+
+Each phase also ends with a **Make** session (your own piece, no reference track) and an **end-of-phase review** (see the bottom of this file).
+
 ## Phase 0: Setup (1 session)
 
 | # | Lesson | Outcome |
@@ -23,6 +30,7 @@ You learn to hear and count beats, bars and tempo, and what each drum does.
 | 05 | Groove: swing, accents, randomness | Which half is swung? |
 | 06 | Challenge: Phuture's "Acid Tracks" drums | — |
 | 06b | Bonus: drums beyond techno. The kick and snare grooves of Queen's "Another One Bites the Dust" and "Radio Ga Ga", and Metallica's "Enter Sandman", by ear. Rock and funk backbeats against techno's four-to-the-floor. | — |
+| M1 | Make: your own 8-bar drum loop, using only Phase 1 tools (drums, grid, groove). No reference track. | — |
 
 ## Phase 2: Sound (7 sessions, headphones needed)
 
@@ -31,12 +39,14 @@ What sound is, and how synths and filters shape it.
 | # | Lesson |
 | --- | --- |
 | 07 | What sound is: vibration, frequency, pitch |
+| 07b | Loudness and your ears: gain, clipping, and listening at safe levels on headphones |
 | 08 | The frequency map: sub, bass, mids, highs, and where each instrument lives |
 | 09 | Waveforms and timbre: sine, saw, square, triangle |
 | 10 | Filters and resonance |
 | 11 | Envelopes: attack, decay, sustain, release, and filter envelopes |
 | 12 | Effects: reverb, delay, distortion, sidechain |
 | 13 | Challenge: the "Acid Tracks" 303 line |
+| M2 | Make: a loop with one synth line you shaped yourself, with filter and envelope |
 
 ## Phase 3: Notes and keys (7 sessions)
 
@@ -52,6 +62,7 @@ Enough pitch theory to write basslines and riffs that don't clash.
 | 19 | Chords: triads, stacking notes, simple progressions |
 | 20 | Challenge: Jeff Mills' "The Bells" riff |
 | 20b | Bonus: basslines and riffs by ear. Queen's "Another One Bites the Dust" bassline, the synth and chords of "Radio Ga Ga" and "It's a Kind of Magic", and the "Enter Sandman" riff. |
+| M3 | Make: your own bassline or riff, in a key you choose, over your M1 or M2 loop |
 
 ## Phase 4: Arrangement (6 sessions)
 
@@ -65,6 +76,7 @@ Turning a loop into a track.
 | 24 | Transitions and automation: sweeps, `mask`, `arrange` |
 | 25 | Track mapping: chart a reference track bar by bar (optionally a Queen song too, to compare verse–chorus song structure with techno's 16-bar blocks) |
 | 26 | Challenge: rebuild a full track structure |
+| M4 | Make: arrange one of your own loops into a 2–3 minute piece with a build, a break and a drop |
 
 ## Phase 5: Style studies (6 sessions)
 
@@ -79,9 +91,18 @@ What defines each style you like, and finding your own sound.
 | 31 | Finding your sound: taste journal review |
 | 32 | Capstone: your own track, start to finish |
 
+## End-of-phase review
+
+At the end of every phase, before starting the next:
+
+1. **Taste review:** reread the taste journal since the last review. What has changed about what you like (tempo, kicks, builds, sounds)? Write a short "My sound so far" paragraph at the top of `taste-journal.md`.
+2. **Wins review:** read the Wins section of `PROGRESS.md`. Compare your Make piece with the previous phase's.
+3. **DAW gate:** go through the checklist below together.
+4. **Share a loop (optional):** record your Make piece and post it, with one thing you learned. You build in public, and this makes the progress visible.
+
 ## The DAW gate
 
-Moving from Strudel to a DAW (such as Ableton Live or FL Studio) is a joint decision, reviewed at the end of every phase. Move when **three or more** of these are true:
+Moving from Strudel to a DAW (such as Ableton Live or FL Studio) is a joint decision, reviewed at the end of every phase. Expect it to come up seriously around the capstone: arranging 5–6 minutes with vocal edits pushes Strudel hard. Move when **three or more** of these are true:
 
 - [ ] You want sounds you can't build in Strudel (designed bass, big leads, layered kicks).
 - [ ] You want to control mixing precisely: EQ, compression, levels you can see.

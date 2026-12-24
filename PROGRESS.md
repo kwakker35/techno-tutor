@@ -14,6 +14,21 @@ Kofi updates this at the end of every session.
 | 05 | Groove | Not started | | |
 | 06 | Challenge: "Acid Tracks" drums | Not started | | |
 
+## Wins
+
+Concrete, dated evidence of progress. Read this on frustrating days.
+
+- 2026-12-22: Passed ear test 1.1 (which bar) 3/3 on the first session with it.
+- 2026-12-22: Taps tempo to within 1 BPM.
+- 2026-12-22: Found `.decay()` himself to make his own open hat.
+- 2026-12-22: "Acid Tracks" went from "don't love it" to 4.5/5 by listening properly.
+- 2026-12-23: Beat the hidden-hat problem (B against C) with a cue he invented: "the kick is more pure in B".
+- 2026-12-23: Types `s`, `bank`, `mask` and `gain` from memory.
+
+## Pitch drill
+
+- Current `minGap`: 7 (not started yet; begins with lesson 04).
+
 ## Open checks
 
 Things to recheck or finish, gathered from lessons and the taste journal. At the start of each session Kofi recommends one or two to clear first (see CLAUDE.md rule 13). Move an item to "Cleared" with the date and result. Items tied to a future lesson wait for it.
